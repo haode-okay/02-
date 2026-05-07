@@ -1,0 +1,17 @@
+# Claude Code
+.claude/
+
+# VS Code
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+
+# Temp & Output
+temp_output/
+logs/
+*.bak
+
+# Data
+data/
